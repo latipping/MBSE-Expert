@@ -9,6 +9,10 @@ One study app for the OMG modelling certifications:
 
 About 4,950 questions with explanations and spec references. Study sessions use spaced repetition with confidence rating; mock exams use 90 questions weighted by each exam's syllabus and the real time limit.
 
+## About and credits
+
+MBSE Expert is an independent study app. Object Management Group (OMG) has no affiliation with the app and does not endorse it. The practice questions are based on published specifications and contain no official or recalled exam questions. See [About and credits](about.html) for copyright and trademark information and links to the source notices.
+
 ## Hosting on GitHub Pages
 
 1. Create a repository and upload everything in this folder (keep the `data` and `icons` folders).
@@ -33,6 +37,7 @@ When you publish an update, change `VERSION` at the top of `sw.js` so installed 
 | Path | Purpose |
 |---|---|
 | `index.html`, `styles.css`, `app.js` | The app |
+| `about.html` | Copyright, trademarks and specification credits |
 | `data/*.json` | Question banks and exam definitions |
 | `sw.js`, `manifest.webmanifest`, `icons/` | Offline support and home-screen install |
 | `REVIEW.md` | Every question that was corrected or removed during the merge, and why |

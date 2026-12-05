@@ -164,7 +164,7 @@ function render() {
 // ---------------- home ----------------
 function renderHome() {
   const { fam, x, E } = cur(), s = stats(fam.id, x);
-  let h = '<header class="masthead"><h1 class="brand">MBSE Expert<span>OMG modelling certifications, one study deck</span></h1><span class="save-state">' + (storageOK ? 'Progress saved on this phone' : 'Progress cannot be saved in this browser mode') + '</span></header>';
+  let h = '<header class="masthead"><h1 class="brand">MBSE Expert<span>Independent study for OMG modelling certifications</span></h1><span class="save-state">' + (storageOK ? 'Progress saved on this phone' : 'Progress cannot be saved in this browser mode') + '</span></header>';
   if (backupDue()) h += '<div class="banner"><p>You have answered ' + (S.answered - S.backup.atAnswered) + ' questions since your last backup.</p><button class="btn amber" id="bkNow">Back up</button></div>';
   h += '<section class="frame">' + frameTab('act', 'Study now') +
     '<p class="exam-name">' + esc(E.n) + '</p><p class="exam-code">' + esc(fam.name) + ', exam ' + esc(E.code) + '</p>' +
@@ -187,7 +187,7 @@ function renderHome() {
     });
     h += '</div>';
   });
-  h += '</section>';
+  h += '</section><footer class="small muted"><p>Practice questions written from published specifications. MBSE Expert is independent of Object Management Group (OMG).</p><a href="about.html">About and credits</a></footer>';
   app.innerHTML = h;
   $('#go').onclick = startSession; $('#mockGo').onclick = startMock;
   const bk = $('#bkNow'); if (bk) bk.onclick = () => saveBackup();

@@ -172,3 +172,5 @@ nav.tabs button[aria-current="page"] svg{stroke:var(--line);stroke-width:2.1}
   @keyframes drop{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
 }
 @media (max-width:380px){.figures b{font-size:24px}.exam-name{font-size:24px}.stem{font-size:18.5px}}
+
+a{color:var(--line);text-underline-offset:.15em}
