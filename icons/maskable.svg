@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#15233B"/><g transform="translate(256 256) scale(.78) translate(-256 -256)">
+  <rect x="72" y="88" width="368" height="336" fill="none" stroke="#6FB0B5" stroke-width="18"/>
+  <path d="M72 88 H262 V146 L232 176 H72 Z" fill="#6FB0B5"/>
+  <text x="98" y="155" font-family="Arial Narrow, Arial, sans-serif" font-weight="700" font-size="58" fill="#15233B">bdd</text>
+  <rect x="154" y="250" width="92" height="64" fill="none" stroke="#E3EAEE" stroke-width="14"/>
+  <rect x="300" y="250" width="92" height="64" fill="none" stroke="#E3EAEE" stroke-width="14"/>
+  <path d="M246 282 H300" stroke="#E3EAEE" stroke-width="14"/>
+  <path d="M246 282 l22 -14 l22 14 l-22 14 z" fill="#E0A526"/>
+</g></svg>

@@ -1,0 +1,410 @@
+{
+ "version": "2026-12-05",
+ "families": [
+  {
+   "id": "sysml",
+   "name": "SysML v1",
+   "sub": "OMG Certified Systems Modeling Professional (OCSMP)",
+   "bank": "sysml",
+   "topics": {
+    "blk": {
+     "n": "Blocks, bdd and ibd",
+     "c": "#2F7F86"
+    },
+    "pkg": {
+     "n": "Packages and model organisation",
+     "c": "#6A4C93"
+    },
+    "par": {
+     "n": "Constraints and parametrics",
+     "c": "#2D6CB5"
+    },
+    "act": {
+     "n": "Activities",
+     "c": "#A8661E"
+    },
+    "stm": {
+     "n": "State machines",
+     "c": "#3E8E5A"
+    },
+    "sd": {
+     "n": "Sequence diagrams",
+     "c": "#B04A63"
+    },
+    "xc": {
+     "n": "Allocations and cross-cutting",
+     "c": "#5B6B7F"
+    },
+    "req": {
+     "n": "Requirements",
+     "c": "#8C7A1F"
+    },
+    "uc": {
+     "n": "Use cases",
+     "c": "#1F8FA8"
+    },
+    "model": {
+     "n": "Model concepts and guidelines",
+     "c": "#7A4FB8"
+    },
+    "ext": {
+     "n": "Stereotypes and profiles",
+     "c": "#C0592F"
+    },
+    "meth": {
+     "n": "Methodology and lifecycle",
+     "c": "#4F7A2E"
+    },
+    "ocl": {
+     "n": "OCL",
+     "c": "#9A3D8C"
+    },
+    "qual": {
+     "n": "Model quality",
+     "c": "#356C9E"
+    },
+    "custom": {
+     "n": "Metamodelling, profiles, libraries, viewpoints",
+     "c": "#A04848"
+    },
+    "integ": {
+     "n": "UML, MARTE, UPDM, Modelica",
+     "c": "#2E8A7A"
+    },
+    "tools": {
+     "n": "Tool integration and interchange",
+     "c": "#6E6A2A"
+    }
+   },
+   "exams": {
+    "U": {
+     "n": "Model User",
+     "code": "OCSMP-MU100",
+     "pass": 56,
+     "pct": 62,
+     "min": 90,
+     "w": {
+      "blk": 22,
+      "pkg": 7,
+      "par": 7,
+      "act": 13,
+      "stm": 10,
+      "sd": 7,
+      "xc": 20,
+      "req": 7,
+      "uc": 7
+     },
+     "count": 490
+    },
+    "F": {
+     "n": "Model Builder Fundamental",
+     "code": "OCSMP-MBF200",
+     "pass": 60,
+     "pct": 67,
+     "min": 105,
+     "w": {
+      "act": 8,
+      "sd": 8,
+      "stm": 8,
+      "blk": 23,
+      "par": 10,
+      "model": 10,
+      "pkg": 9,
+      "req": 10,
+      "uc": 6,
+      "xc": 4,
+      "ext": 4
+     },
+     "count": 608
+    },
+    "I": {
+     "n": "Model Builder Intermediate",
+     "code": "OCSMP-MBI300",
+     "pass": 55,
+     "pct": 61,
+     "min": 105,
+     "w": {
+      "act": 12,
+      "sd": 10,
+      "stm": 11,
+      "blk": 29,
+      "par": 11,
+      "req": 5,
+      "uc": 5,
+      "model": 6,
+      "pkg": 6,
+      "ext": 5
+     },
+     "count": 819
+    },
+    "A": {
+     "n": "Model Builder Advanced",
+     "code": "OCSMP-MBA400",
+     "pass": 64,
+     "pct": 71,
+     "min": 105,
+     "w": {
+      "meth": 22,
+      "ocl": 6,
+      "qual": 7,
+      "custom": 25,
+      "integ": 20,
+      "tools": 20
+     },
+     "count": 299
+    }
+   }
+  },
+  {
+   "id": "v2",
+   "name": "SysML v2",
+   "sub": "SysML v2 Model User",
+   "bank": "v2",
+   "topics": {
+    "found": {
+     "n": "Foundations",
+     "c": "#2F7F86"
+    },
+    "beh": {
+     "n": "Behaviour",
+     "c": "#6A4C93"
+    },
+    "struct": {
+     "n": "Structure",
+     "c": "#2D6CB5"
+    },
+    "req": {
+     "n": "Requirements and constraints",
+     "c": "#A8661E"
+    },
+    "cases": {
+     "n": "Cases",
+     "c": "#3E8E5A"
+    },
+    "supp": {
+     "n": "Supporting concepts",
+     "c": "#B04A63"
+    }
+   },
+   "exams": {
+    "M": {
+     "n": "SysML v2 Model User",
+     "code": "SysMLv2-MU",
+     "pass": 63,
+     "pct": 70,
+     "min": 150,
+     "w": {
+      "found": 39,
+      "beh": 33,
+      "struct": 18,
+      "req": 5,
+      "cases": 3,
+      "supp": 2
+     },
+     "count": 1027
+    }
+   }
+  },
+  {
+   "id": "uml",
+   "name": "UML 2",
+   "sub": "OMG Certified UML Professional 2 (OCUP 2)",
+   "bank": "uml",
+   "topics": {
+    "classd": {
+     "n": "Class diagram",
+     "c": "#2F7F86"
+    },
+    "act": {
+     "n": "Activities",
+     "c": "#6A4C93"
+    },
+    "sd": {
+     "n": "Sequence diagram",
+     "c": "#2D6CB5"
+    },
+    "why": {
+     "n": "Why we model",
+     "c": "#A8661E"
+    },
+    "stm": {
+     "n": "State machines",
+     "c": "#3E8E5A"
+    },
+    "obj": {
+     "n": "Object diagram",
+     "c": "#B04A63"
+    },
+    "pkg": {
+     "n": "Package diagram",
+     "c": "#5B6B7F"
+    },
+    "uc": {
+     "n": "Use cases",
+     "c": "#8C7A1F"
+    },
+    "actact": {
+     "n": "Activities and actions",
+     "c": "#1F8FA8"
+    },
+    "basic": {
+     "n": "Basic structure",
+     "c": "#7A4FB8"
+    },
+    "inter": {
+     "n": "Interactions",
+     "c": "#C0592F"
+    },
+    "stmuc": {
+     "n": "State machines and use cases",
+     "c": "#4F7A2E"
+    },
+    "comp": {
+     "n": "Components",
+     "c": "#9A3D8C"
+    },
+    "cb": {
+     "n": "Common behaviour",
+     "c": "#356C9E"
+    },
+    "sc": {
+     "n": "Structured classifiers",
+     "c": "#A04848"
+    },
+    "cls": {
+     "n": "Classification",
+     "c": "#2E8A7A"
+    },
+    "cs": {
+     "n": "Common structure",
+     "c": "#6E6A2A"
+    },
+    "mof": {
+     "n": "MOF and metamodelling",
+     "c": "#5A5AB0"
+    },
+    "actions": {
+     "n": "Actions",
+     "c": "#B07A2A"
+    },
+    "alf": {
+     "n": "Alf",
+     "c": "#3A7F4F"
+    },
+    "fuml": {
+     "n": "fUML",
+     "c": "#8A4F6F"
+    }
+   },
+   "exams": {
+    "F": {
+     "n": "Foundation",
+     "code": "OCUP2-FOUND100",
+     "pass": 60,
+     "pct": 67,
+     "min": 120,
+     "w": {
+      "classd": 25,
+      "act": 20,
+      "sd": 15,
+      "why": 15,
+      "stm": 10,
+      "obj": 5,
+      "pkg": 5,
+      "uc": 5
+     },
+     "count": 669
+    },
+    "I": {
+     "n": "Intermediate",
+     "code": "OCUP2-INT200",
+     "pass": 51,
+     "pct": 57,
+     "min": 105,
+     "w": {
+      "actact": 20,
+      "basic": 16,
+      "inter": 14,
+      "stmuc": 13,
+      "comp": 12,
+      "cb": 10,
+      "sc": 9,
+      "cls": 6
+     },
+     "count": 1212
+    },
+    "A": {
+     "n": "Advanced",
+     "code": "OCUP2-ADV300",
+     "pass": 57,
+     "pct": 63,
+     "min": 105,
+     "w": {
+      "cs": 21,
+      "cls": 14,
+      "mof": 12,
+      "act": 9,
+      "inter": 9,
+      "sc": 8,
+      "actions": 7,
+      "alf": 6,
+      "fuml": 6,
+      "stm": 5,
+      "cb": 3
+     },
+     "count": 1773
+    }
+   }
+  },
+  {
+   "id": "uaf",
+   "name": "UAF",
+   "sub": "Unified Architecture Framework Model User",
+   "bank": "uaf",
+   "topics": {
+    "dmm": {
+     "n": "UAF DMM concepts",
+     "c": "#2F7F86"
+    },
+    "views": {
+     "n": "Application of view specifications",
+     "c": "#6A4C93"
+    },
+    "grid": {
+     "n": "UAF grid",
+     "c": "#2D6CB5"
+    },
+    "gen": {
+     "n": "General UAF",
+     "c": "#A8661E"
+    },
+    "repr": {
+     "n": "View representations",
+     "c": "#3E8E5A"
+    },
+    "trace": {
+     "n": "Traceability and model analysis",
+     "c": "#B04A63"
+    }
+   },
+   "exams": {
+    "U": {
+     "n": "UAF Model User",
+     "code": "UAF-MU",
+     "pass": 56,
+     "pct": 62,
+     "min": 90,
+     "w": {
+      "dmm": 31,
+      "views": 27,
+      "grid": 22,
+      "gen": 9,
+      "repr": 7,
+      "trace": 4
+     },
+     "count": 932
+    }
+   }
+  }
+ ]
+}
