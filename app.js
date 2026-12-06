@@ -223,8 +223,8 @@ function renderQuiz() {
     let cls = ok ? 'ok' : 'bad', title = ok ? 'Correct' : 'Not quite', extra = '';
     if (!ok && Q.conf === 'sure') { cls = 'warn'; title = 'Confident, but wrong'; extra = '<p>Confident mistakes are the ones most worth a pause. Read why, then say the right answer to yourself.</p>'; }
     if (ok && Q.conf === 'guess') extra = '<p>A lucky guess counts as weak recall, so this comes back soon.</p>';
-    h += '<div class="fb ' + cls + '"><h3>' + title + '</h3>' + extra + '<p>' + rich(q.e) + '</p>' + (q.r ? '<p class="ref">Source: ' + esc(q.r) + '</p>' : '') + '</div>';
     h += '<button class="btn" id="next">' + (Q.i + 1 < Q.list.length ? 'Next question' : (Q.inRelearn || !Q.results.some(r => !r.ok) ? 'Finish' : 'Review missed questions')) + '</button>';
+    h += '<div class="fb ' + cls + '"><h3>' + title + '</h3>' + extra + '<p>' + rich(q.e) + '</p>' + (q.r ? '<p class="ref">Source: ' + esc(q.r) + '</p>' : '') + '</div>';
   }
   h += '</section>';
   app.innerHTML = h;
@@ -239,7 +239,10 @@ function renderQuiz() {
     Q.checked = true; const ok = isCorrect(q, Q.sel);
     if (!Q.inRelearn) { grade(id, ok, Q.conf); Q.results.push({ q, ok, conf: Q.conf }); }
     else if (ok) { const cc = card(id); cc.due = now() + 10 * MIN; }
-    save(); renderQuiz(); const fb = app.querySelector('.fb'); if (fb) fb.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    save(); renderQuiz();
+    const next = $('#next');
+    next.focus({ preventScroll: true });
+    next.scrollIntoView({ block: 'nearest' });
   };
   const n = $('#next'); if (n) n.onclick = () => {
     if (Q.i + 1 < Q.list.length) { Q.i++; prep(); renderQuiz(); window.scrollTo(0, 0); return; }

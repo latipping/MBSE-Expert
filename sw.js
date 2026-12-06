@@ -1,5 +1,5 @@
 // Offline support: app shell and question files are cached; bump VERSION when publishing changes.
-const VERSION = 'mbse-expert-2026-12-05-credits';
+const VERSION = 'mbse-expert-2026-12-06';
 const SHELL = ['./', 'index.html', 'about.html', 'styles.css', 'app.js', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/apple-touch-icon.png',
   'data/meta.json', 'data/sysml.json', 'data/v2.json', 'data/uml.json', 'data/uaf.json'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
