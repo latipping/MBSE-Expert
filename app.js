@@ -410,7 +410,9 @@ function renderSettings() {
   h += '</section><section class="frame">' + frameTab('uc', 'Reset');
   const { E } = cur();
   h += '<div class="set"><p>Reset clears progress on this phone only. Save a backup first if you may want it back.</p><div class="btnrow"><button class="btn ghost" id="rsE">Reset ' + esc(E.code) + '</button><button class="btn ghost" id="rsA">Reset everything</button></div></div>';
-  h += '<p class="small muted" style="margin-top:12px">Question bank ' + esc(META.version) + '. The four earlier banks were merged and reviewed: questions whose wording gave the answer away, had two right answers or were mangled by blanking were rewritten or removed.</p></section>';
+  h += '</section><section class="frame">' + frameTab('pkg', 'Versions') +
+    '<p>App version <strong>' + esc(APP_VERSION) + '</strong></p>' +
+    '<p>Question bank version <strong>' + esc(META.version) + '</strong></p></section>';
   app.innerHTML = h;
   $('#bkSave').onclick = saveBackup;
   $('#bkLoad').onclick = () => { const f = $('#fileIn'); f.value = ''; f.click(); };
@@ -433,5 +435,5 @@ document.addEventListener('visibilitychange', () => { if (document.visibilitySta
 loadData().then(() => { render(); }).catch(err => { console.error(err);
   app.innerHTML = '<section class="frame">' + frameTab('req', 'Questions could not load') + '<p>The question files did not load. Check the connection and reload. If you opened index.html straight from a folder, serve it from GitHub Pages or a local web server instead, because browsers block reading the data files from disk.</p></section>';
 });
-if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => {});
+if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(() => {});
 })();

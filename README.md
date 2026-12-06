@@ -21,7 +21,13 @@ MBSE Expert is an independent study app. Object Management Group (OMG) has no af
 
 The app must be served over http(s); opening `index.html` straight from disk will not load the question files.
 
-When you publish an update, change `VERSION` at the top of `sw.js` so installed copies pick up the new files.
+## Versioning and releases
+
+**Backup & settings → Versions** shows the app release and the question-bank revision. The release tag captures the complete repository, including the app, question banks, assets and documentation.
+
+1. For each app release, update `APP_VERSION` in `version.js`. Use patch versions for fixes, minor versions for backward-compatible features, and major versions for breaking changes. The service worker uses this same version to refresh the offline cache.
+2. When the question banks or exam definitions change, update `version` in `data/meta.json` to the revision date (YYYY-MM-DD). App-only changes keep the existing question-bank revision.
+3. Record the changes in [CHANGELOG.md](CHANGELOG.md), commit them, and tag the release commit with the matching app version, for example `v1.0.0`. Push the commit and tag to GitHub.
 
 ## On the phone
 
