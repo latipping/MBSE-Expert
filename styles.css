@@ -120,6 +120,7 @@ code{font-family:var(--mono);font-size:.86em;background:var(--wash);border-radiu
 .seg button{flex:1;border:1.5px solid var(--hair);background:var(--sheet);border-radius:4px;padding:10px 6px;font-size:15px}
 .seg button[aria-pressed="true"]{border-color:var(--line);background:var(--wash);font-weight:700}
 .fb{border-radius:3px;padding:13px 15px;margin:4px 0 14px;border-left:4px solid}
+#next + .fb{margin-top:12px}
 .fb.ok{background:var(--ok-bg);border-color:var(--ok)} .fb.bad{background:var(--bad-bg);border-color:var(--bad)} .fb.warn{background:var(--warn-bg);border-color:var(--amber)}
 .fb h3{margin:0 0 6px;font-family:var(--cond);font-size:20px}
 .fb p{margin:0 0 6px;font-size:15.5px}
