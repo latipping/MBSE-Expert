@@ -1,8 +1,12 @@
 # Changelog
 
-## 1.0.2 (2026-12-10)
+## 1.0.3 (2026-12-10)
 
 - Removed five additional self-answering questions and [documented all 208 removals](REMOVED-QUESTIONS.md).
+
+## 1.0.2 (2026-12-10)
+
+- Fixed long code and text overflowing question cards in Study, Mock Exam and their review screens.
 
 ## 1.0.1 (2026-12-10)
 
