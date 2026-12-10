@@ -21,6 +21,12 @@ MBSE Expert is an independent study app. Object Management Group (OMG) has no af
 
 The app must be served over http(s); opening `index.html` straight from disk will not load the question files.
 
+## Cloudflare Workers previews
+
+Run the preview deploy command from the repository root, where Wrangler reads `wrangler.jsonc`. The `previews` block is required by `wrangler preview`, even when empty. The configuration assumes the Cloudflare Worker is named `mbse-expert`. The asset allowlist in `.assetsignore` controls which files Cloudflare serves.
+
+Check the deploy configuration locally with `npx --yes wrangler@4.171.1 deploy --dry-run`. Cloudflare Builds can use `npx --yes wrangler@4.171.1 preview` as its preview deploy command to use the same tested CLI version.
+
 ## Versioning and releases
 
 **Backup & settings → Versions** shows the app release and the question-bank revision. The release tag captures the complete repository, including the app, question banks, assets and documentation.

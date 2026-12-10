@@ -1,0 +1,14 @@
+# Serve only the static app from the repository root.
+*
+!index.html
+!about.html
+!styles.css
+!version.js
+!app.js
+!sw.js
+!manifest.webmanifest
+!data/
+!data/*.json
+!icons/
+!icons/*.png
+!icons/*.svg
