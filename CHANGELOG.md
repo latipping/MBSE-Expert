@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 (2026-12-10)
+
+- Fixed long code and text overflowing question cards in Study, Mock Exam and their review screens.
+
 ## 1.0.1 (2026-12-10)
 
 - Removed 203 questions whose wording gave away the answer across the SysML v1, SysML v2, UML and UAF banks. This includes UAF grid questions that spell out the view name.

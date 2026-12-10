@@ -208,7 +208,7 @@ function renderQuiz() {
   let h = '<div class="qtop"><button class="xbtn" id="quit">End</button><div class="bar"><i style="width:' + (Q.i / Q.list.length * 100) + '%"></i></div><span class="count">' + pos + '</span></div>';
   h += '<section class="frame">' + frameTab(Q.inRelearn ? 'stm' : 'act', Q.inRelearn ? 'Second look' : 'Question');
   h += '<div class="chips"><span class="chip"><span class="sw" style="background:' + T.c + '"></span>' + esc(T.n) + '</span>' + (!seen(id) && !Q.inRelearn ? '<span class="chip">new</span>' : '') + '</div>';
-  h += '<p class="stem">' + stemHTML(q.q) + '</p><p class="hint">' + (multi ? 'Select ' + q.a.length + ' answers.' : 'Select one answer.') + '</p>';
+  h += '<div class="stem">' + stemHTML(q.q) + '</div><p class="hint">' + (multi ? 'Select ' + q.a.length + ' answers.' : 'Select one answer.') + '</p>';
   Q.order.forEach((oi, pi) => {
     let cls = 'opt' + (multi ? ' multi' : '');
     if (Q.checked) { const A = q.a.includes(oi), Se = Q.sel.includes(oi); if (A && Se) cls += ' right'; else if (Se) cls += ' wrong'; else if (A) cls += ' right missed'; }
@@ -256,7 +256,7 @@ function renderSummary() {
   let h = '<section class="frame">' + frameTab('act', 'Session complete', 'h1') + '<p class="score">' + ok + '<small> / ' + r.length + ' correct</small></p>';
   if (sureWrong) h += '<p class="small">' + sureWrong + ' confident ' + (sureWrong === 1 ? 'mistake is' : 'mistakes are') + ' scheduled to return in about 10 minutes.</p>';
   const missed = r.filter(x => !x.ok);
-  if (missed.length) { h += '<details><summary>Missed questions (' + missed.length + ')</summary>'; missed.forEach(x => { h += '<div class="miss"><p>' + stemHTML(x.q.q) + '</p><p><b>Answer:</b> ' + x.q.a.map(i => rich(x.q.o[i])).join('; ') + '</p></div>'; }); h += '</details>'; }
+  if (missed.length) { h += '<details><summary>Missed questions (' + missed.length + ')</summary>'; missed.forEach(x => { h += '<div class="miss"><div class="stem">' + stemHTML(x.q.q) + '</div><p><b>Answer:</b> ' + x.q.a.map(i => rich(x.q.o[i])).join('; ') + '</p></div>'; }); h += '</details>'; }
   h += '<div style="margin-top:14px"><button class="btn" id="again">Study another ' + S.settings.session + '</button><button class="btn ghost" id="home">Back to overview</button></div></section>';
   app.innerHTML = h;
   $('#again').onclick = startSession; $('#home').onclick = () => nav('home');
@@ -281,7 +281,7 @@ function renderMock() {
   if (Q.grid) { h += '<section class="frame">' + frameTab('sd', 'All questions') + '<div class="grid90">' + Q.list.map((_, i) => '<button data-g="' + i + '" class="' + (Q.ans[i].length ? 'ans ' : '') + (Q.flags[i] ? 'fl ' : '') + (i === Q.i ? 'cur' : '') + '" aria-label="Question ' + (i + 1) + '">' + (i + 1) + '</button>').join('') + '</div><button class="btn amber" id="submit" style="margin-top:14px">Submit exam</button></section>'; }
   h += '<section class="frame">' + frameTab('sd', 'Question ' + (Q.i + 1) + ' of ' + Q.list.length);
   h += '<div style="display:flex;justify-content:flex-end"><button class="flag" id="flag" aria-pressed="' + Q.flags[Q.i] + '">' + (Q.flags[Q.i] ? 'Flagged' : 'Flag for review') + '</button></div>';
-  h += '<p class="stem">' + stemHTML(q.q) + '</p><p class="hint">' + (multi ? 'Select ' + q.a.length + ' answers.' : 'Select one answer.') + '</p>';
+  h += '<div class="stem">' + stemHTML(q.q) + '</div><p class="hint">' + (multi ? 'Select ' + q.a.length + ' answers.' : 'Select one answer.') + '</p>';
   Q.orders[Q.i].forEach((oi, pi) => { h += '<button class="opt' + (multi ? ' multi' : '') + '" data-oi="' + oi + '" aria-pressed="' + Q.ans[Q.i].includes(oi) + '"><span class="mk">' + 'ABCDEF'[pi] + '</span><span>' + rich(q.o[oi]) + '</span></button>'; });
   h += '<div class="btnrow" style="margin-top:6px"><button class="btn ghost" id="prev"' + (Q.i ? '' : ' disabled') + '>Previous</button><button class="btn" id="nxt">' + (Q.i + 1 < Q.list.length ? 'Next' : 'Review and submit') + '</button></div></section>';
   app.innerHTML = h;
@@ -314,7 +314,7 @@ function renderMockRes() {
   $('#home').onclick = () => nav('home');
   app.querySelectorAll('[data-g]').forEach(b => b.onclick = () => {
     const i = +b.dataset.g, q = Q.list[i], ok = isCorrect(q, Q.ans[i]);
-    $('#rev').innerHTML = '<div class="miss"><p><b>Question ' + (i + 1) + '</b></p><p class="stem" style="font-size:17px">' + stemHTML(q.q) + '</p><p><b>Your answer:</b> ' + (Q.ans[i].length ? Q.ans[i].map(o => rich(q.o[o])).join('; ') : 'none') + '</p><p><b>Correct:</b> ' + q.a.map(o => rich(q.o[o])).join('; ') + '</p><div class="fb ' + (ok ? 'ok' : 'bad') + '"><p>' + rich(q.e) + '</p>' + (q.r ? '<p class="ref">Source: ' + esc(q.r) + '</p>' : '') + '</div></div>';
+    $('#rev').innerHTML = '<div class="miss"><p><b>Question ' + (i + 1) + '</b></p><div class="stem">' + stemHTML(q.q) + '</div><p><b>Your answer:</b> ' + (Q.ans[i].length ? Q.ans[i].map(o => rich(q.o[o])).join('; ') : 'none') + '</p><p><b>Correct:</b> ' + q.a.map(o => rich(q.o[o])).join('; ') + '</p><div class="fb ' + (ok ? 'ok' : 'bad') + '"><p>' + rich(q.e) + '</p>' + (q.r ? '<p class="ref">Source: ' + esc(q.r) + '</p>' : '') + '</div></div>';
     $('#rev').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   });
 }
