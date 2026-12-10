@@ -1,0 +1,223 @@
+# Removed self-answering questions
+
+This record combines the original review and the cleanup on main. It lists questions whose wording gave away the answer, including UAF grid mappings and metamodel questions where the answer was embedded in the prompt. Retained questions keep their IDs and contents.
+
+## SysML v1 — 6 removed (1151 → 1145)
+
+- **ID 236:** Which relationship is used when a requirement is a read-only copy of a master requirement, often for reuse in another namespace? — Answer: «copy»
+- **ID 248:** On a requirement, which derived property lists the requirements derived from this requirement? — Answer: derived
+- **ID 249:** On a requirement, which derived property lists the requirements this requirement is derived from? — Answer: derivedFrom
+- **ID 330:** Which SysML concept does the specification describe as follows? “The ____ stereotype is automatically applied to the classifier that types a property with a propertyspecific type. This classifier can contain definitions of new or redefined features that extend the original classifier referenced by the property-specific type.” — Answer: «propertySpecificType»
+- **ID 376:** In SysML, what element extended UML Package to represent a view in version 1.2? — Answer: «view»
+- **ID 445:** What does an activity diagram’s frame designate? — Answer: An activity
+
+## SysML v2 — 50 removed (1027 → 977)
+
+- **ID 35:** In the SysML v2 abstract syntax, ReferenceUsage directly specialises which metaclass? — Answer: Usage
+- **ID 68:** Which property of Usage is described as: “The Usages that are features of this Usage (not necessarily owned).”? — Answer: /usage
+- **ID 73:** In the SysML v2 abstract syntax, AttributeDefinition directly specialises which metaclass? — Answer: Definition
+- **ID 74:** In the SysML v2 abstract syntax, AttributeUsage directly specialises which metaclass? — Answer: Usage
+- **ID 83:** In the SysML v2 abstract syntax, OccurrenceDefinition directly specialises which metaclass? — Answer: Definition
+- **ID 86:** In the SysML v2 abstract syntax, OccurrenceUsage directly specialises which metaclass? — Answer: Usage
+- **ID 105:** In the SysML v2 abstract syntax, ConjugatedPortDefinition directly specialises which metaclass? — Answer: PortDefinition
+- **ID 110:** In the SysML v2 abstract syntax, PortConjugation directly specialises which metaclass? — Answer: Conjugation
+- **ID 114:** Which SysML v2 metaclass has this rule? “The conjugatedPortDefinition of a(n) ____ is the ownedMember that is a ConjugatedPortDefinition.” — Answer: PortDefinition
+- **ID 115:** Which SysML v2 metaclass has this rule? “Unless it is a ConjugatedPortDefinition, a(n) ____ must have exactly one ownedMember that is a ConjugatedPortDefinition.” — Answer: PortDefinition
+- **ID 122:** In the SysML v2 abstract syntax, BindingConnectorAsUsage directly specialises which metaclass? — Answer: ConnectorAsUsage
+- **ID 132:** Which SysML v2 metaclass is described as follows? “A(n) ____ is both a Connector and a Usage. ____ cannot itself be instantiated in a SysML model, but it is a base class for the concrete classes BindingConnectorAsUsage, SuccessionAsUsage, ConnectionUsage and FlowConnectionUsage.” — Answer: ConnectorAsUsage
+- **ID 133:** In the SysML v2 abstract syntax, ConnectorAsUsage directly specialises which metaclass? — Answer: Connector
+- **ID 135:** In the SysML v2 abstract syntax, SuccessionAsUsage directly specialises which metaclass? — Answer: Succession
+- **ID 146:** Which property of AllocationDefinition is described as: “The AllocationUsages that refine the ____ mapping defined by this AllocationDefinition.”? — Answer: /allocation
+- **ID 157:** In the SysML v2 abstract syntax, FlowUsage directly specialises which metaclass? — Answer: Flow
+- **ID 161:** In the SysML v2 abstract syntax, SuccessionFlowUsage directly specialises which metaclass? — Answer: FlowUsage
+- **ID 163:** In the SysML v2 abstract syntax, AcceptActionUsage directly specialises which metaclass? — Answer: ActionUsage
+- **ID 170:** Which property of ActionDefinition is described as: “The ActionUsages that are steps in this ActionDefinition, which define the ____ that specify the behavior of the ActionDefinition.”? — Answer: /action
+- **ID 195:** In the SysML v2 abstract syntax, PerformActionUsage directly specialises which metaclass? — Answer: ActionUsage
+- **ID 198:** In the SysML v2 abstract syntax, TerminateActionUsage directly specialises which metaclass? — Answer: ActionUsage
+- **ID 212:** Which property of StateDefinition is described as: “The StateUsages, which are actions in the StateDefinition, that specify the discrete ____ in the behavior defined by the StateDefinition.”? — Answer: /state
+- **ID 224:** In the SysML v2 abstract syntax, TransitionFeatureMembership directly specialises which metaclass? — Answer: FeatureMembership
+- **ID 235:** Which property of CalculationDefinition is described as: “The actions of this CalculationDefinition that are CalculationUsages.”? — Answer: /calculation
+- **ID 262:** Which property of RequirementDefinition is described as: “The ConcernUsages framed by this RequirementDefinition, which are the ownedConcerns of all FramedConcernMemberships of the RequirementDefinition.”? — Answer: /framedConcern
+- **ID 273:** Which property of RequirementUsage is described as: “The ConcernUsages framed by this RequirementUsage, which are the ownedConcerns of all FramedConcernMemberships of the RequirementUsage.”? — Answer: /framedConcern
+- **ID 291:** In the SysML v2 abstract syntax, AnalysisCaseDefinition directly specialises which metaclass? — Answer: CaseDefinition
+- **ID 292:** Which property of AnalysisCaseDefinition is described as: “An Expression used to compute the result of the AnalysisCaseDefinition, owned via a ResultExpressionMembership.”? — Answer: /resultExpression
+- **ID 297:** Which property of AnalysisCaseUsage is described as: “An Expression used to compute the result of the AnalysisCaseUsage, owned via a ResultExpressionMembership.”? — Answer: /resultExpression
+- **ID 304:** In the SysML v2 abstract syntax, VerificationCaseDefinition directly specialises which metaclass? — Answer: CaseDefinition
+- **ID 308:** In the SysML v2 abstract syntax, VerificationCaseUsage directly specialises which metaclass? — Answer: CaseUsage
+- **ID 316:** In the SysML v2 abstract syntax, UseCaseDefinition directly specialises which metaclass? — Answer: CaseDefinition
+- **ID 320:** In the SysML v2 abstract syntax, UseCaseUsage directly specialises which metaclass? — Answer: CaseUsage
+- **ID 541:** Which SysML v2 textual notation declares a terminate action that ends the occurrence performing it? — Answer: terminate;
+- **ID 860:** Which property of the KerML metaclass Element is described as: “The ____ to be used for this Element during ____ resolution within its owningNamespace. This is derived using the effectiveName() operation. By default, it is the same as the declaredName, but this is overridden for…”? — Answer: /name
+- **ID 866:** Which property of the KerML metaclass Element is described as: “The Namespace that owns this Element, which is the membershipOwningNamespace of the owningMembership of this Element, if any.”? — Answer: /owningNamespace
+- **ID 869:** Which property of the KerML metaclass Element is described as: “The ____ to be used for this Element during name resolution within its owningNamespace. This is derived using the effectiveShortName() operation. By default, it is the same as the declaredShortName, but this is…”? — Answer: /shortName
+- **ID 884:** In the KerML abstract syntax, AnnotatingElement directly specialises which metaclass? — Answer: Element
+- **ID 904:** Which KerML metaclass, underlying SysML v2, is described as follows? “A(n) ____ is an Relationship between its importOwningNamespace and either a Membership (for a MembershipImport) or another Namespace (for a NamespaceImport), which determines a set of Memberships that become importedMemberships of the importOwningNamespace. If isImportAll = false (the default), then…” — Answer: Import
+- **ID 910:** In the KerML abstract syntax, MembershipImport directly specialises which metaclass? — Answer: Import
+- **ID 913:** Which property of the KerML metaclass Namespace is described as: “The set of all ____ Elements of this Namespace, which are the memberElements of all memberships of the Namespace.”? — Answer: /member
+- **ID 924:** In the KerML abstract syntax, OwningMembership directly specialises which metaclass? — Answer: Membership
+- **ID 931:** Which KerML metaclass, underlying SysML v2, is described as follows? “A(n) ____ is a Relationship between Types asserted to have interpretations that are not shared (disjoint) between them, identified as typeDisjoined and disjoiningType. For example, a Classifier for mammals is disjoint from a Classifier for minerals, and a Feature for people's parents is disjoint from…” — Answer: Disjoining
+- **ID 945:** Which property of the KerML metaclass Type is described as: “The ownedMemberFeatures of the featureMemberships of this Type.”? — Answer: /feature
+- **ID 957:** Which property of the KerML metaclass Type is described as: “The ownedMemberFeatures of the ownedFeatureMemberships of this Type.”? — Answer: /ownedFeature
+- **ID 974:** Which property of the KerML metaclass Feature is described as: “Indicates how values of this Feature are determined or used (as specified for the FeatureDirectionKind).”? — Answer: direction
+- **ID 999:** In the KerML abstract syntax, ReferenceSubsetting directly specialises which metaclass? — Answer: Subsetting
+- **ID 1000:** Which KerML metaclass, underlying SysML v2, is described as follows? “____ is Specialization in which the specific and general Types are Features. This means all values of the subsettingFeature (on instances of its domain, i.e., the intersection of its featuringTypes) are values of the subsettedFeature on instances of its domain. To support this the domain of the…” — Answer: Subsetting
+- **ID 1003:** Which KerML metaclass has this rule? “The subsettedFeature must be accessible by the subsettingFeature.” — Answer: Subsetting
+- **ID 1004:** Which KerML metaclass has this rule? “If the subsettedFeature of a(n) ____ has isUnique = true, then the subsettingFeature must have isUnique = true.” — Answer: Subsetting
+
+## UML 2 — 88 removed (1840 → 1752)
+
+- **ID 378:** A modeller needs an element that matches this description: “A(n) ____ is a DataType whose values are enumerated in the model as EnumerationLiterals.” Which UML metaclass is it? — Answer: Enumeration
+- **ID 380:** A modeller needs an element that matches this description: “____ declare coherent services that are implemented by BehavioredClassifiers that implement the ____ via InterfaceRealizations.” Which UML metaclass is it? — Answer: Interface
+- **ID 723:** In the UML 2.5.1 metamodel, ActivityFinalNode is a direct specialisation of which metaclass? — Answer: FinalNode
+- **ID 746:** In the UML 2.5.1 metamodel, DurationInterval is a direct specialisation of which metaclass? — Answer: Interval
+- **ID 747:** In the UML 2.5.1 metamodel, DurationObservation is a direct specialisation of which metaclass? — Answer: Observation
+- **ID 750:** In the UML 2.5.1 metamodel, IntervalConstraint is a direct specialisation of which metaclass? — Answer: Constraint
+- **ID 762:** In the UML 2.5.1 metamodel, TimeInterval is a direct specialisation of which metaclass? — Answer: Interval
+- **ID 763:** In the UML 2.5.1 metamodel, TimeObservation is a direct specialisation of which metaclass? — Answer: Observation
+- **ID 771:** In the UML 2.5.1 metamodel, AssociationClass is a direct specialisation of which metaclass? — Answer: Association
+- **ID 776:** In the UML 2.5.1 metamodel, ComponentRealization is a direct specialisation of which metaclass? — Answer: Realization
+- **ID 782:** In the UML 2.5.1 metamodel, StructuredClassifier is a direct specialisation of which metaclass? — Answer: Classifier
+- **ID 784:** In the UML 2.5.1 metamodel, FinalState is a direct specialisation of which metaclass? — Answer: State
+- **ID 785:** In the UML 2.5.1 metamodel, ProtocolStateMachine is a direct specialisation of which metaclass? — Answer: StateMachine
+- **ID 786:** In the UML 2.5.1 metamodel, ProtocolTransition is a direct specialisation of which metaclass? — Answer: Transition
+- **ID 793:** In the UML 2.5.1 metamodel, BehavioredClassifier is a direct specialisation of which metaclass? — Answer: Classifier
+- **ID 798:** In the UML 2.5.1 metamodel, InterfaceRealization is a direct specialisation of which metaclass? — Answer: Realization
+- **ID 805:** In the UML 2.5.1 metamodel, ActionExecutionSpecification is a direct specialisation of which metaclass? — Answer: ExecutionSpecification
+- **ID 806:** In the UML 2.5.1 metamodel, BehaviorExecutionSpecification is a direct specialisation of which metaclass? — Answer: ExecutionSpecification
+- **ID 811:** In the UML 2.5.1 metamodel, ExecutionOccurrenceSpecification is a direct specialisation of which metaclass? — Answer: OccurrenceSpecification
+- **ID 816:** In the UML 2.5.1 metamodel, InteractionConstraint is a direct specialisation of which metaclass? — Answer: Constraint
+- **ID 823:** In the UML 2.5.1 metamodel, MessageOccurrenceSpecification is a direct specialisation of which metaclass? — Answer: OccurrenceSpecification
+- **ID 842:** In the UML 2.5.1 metamodel, DirectedRelationship is a direct specialisation of which metaclass? — Answer: Relationship
+- **ID 854:** In the UML 2.5.1 metamodel, ChangeEvent is a direct specialisation of which metaclass? — Answer: Event
+- **ID 856:** In the UML 2.5.1 metamodel, MessageEvent is a direct specialisation of which metaclass? — Answer: Event
+- **ID 857:** In the UML 2.5.1 metamodel, OpaqueBehavior is a direct specialisation of which metaclass? — Answer: Behavior
+- **ID 859:** In the UML 2.5.1 metamodel, TimeEvent is a direct specialisation of which metaclass? — Answer: Event
+- **ID 862:** In the UML 2.5.1 metamodel, BehavioralFeature is a direct specialisation of which metaclass? — Answer: Feature
+- **ID 874:** In the UML 2.5.1 metamodel, StructuralFeature is a direct specialisation of which metaclass? — Answer: Feature
+- **ID 875:** In the UML 2.5.1 metamodel, VariableAction is a direct specialisation of which metaclass? — Answer: Action
+- **ID 876:** In the UML 2.5.1 metamodel, WriteLinkAction is a direct specialisation of which metaclass? — Answer: LinkAction
+- **ID 877:** In the UML 2.5.1 metamodel, WriteStructuralFeatureAction is a direct specialisation of which metaclass? — Answer: StructuralFeatureAction
+- **ID 878:** In the UML 2.5.1 metamodel, WriteVariableAction is a direct specialisation of which metaclass? — Answer: VariableAction
+- **ID 880:** In the UML 2.5.1 metamodel, AcceptEventAction is a direct specialisation of which metaclass? — Answer: Action
+- **ID 882:** In the UML 2.5.1 metamodel, ActionInputPin is a direct specialisation of which metaclass? — Answer: InputPin
+- **ID 889:** In the UML 2.5.1 metamodel, ClearAssociationAction is a direct specialisation of which metaclass? — Answer: Action
+- **ID 890:** In the UML 2.5.1 metamodel, ClearStructuralFeatureAction is a direct specialisation of which metaclass? — Answer: StructuralFeatureAction
+- **ID 891:** In the UML 2.5.1 metamodel, ClearVariableAction is a direct specialisation of which metaclass? — Answer: VariableAction
+- **ID 895:** In the UML 2.5.1 metamodel, CreateObjectAction is a direct specialisation of which metaclass? — Answer: Action
+- **ID 897:** In the UML 2.5.1 metamodel, DestroyObjectAction is a direct specialisation of which metaclass? — Answer: Action
+- **ID 900:** In the UML 2.5.1 metamodel, InputPin is a direct specialisation of which metaclass? — Answer: Pin
+- **ID 901:** In the UML 2.5.1 metamodel, InvocationAction is a direct specialisation of which metaclass? — Answer: Action
+- **ID 902:** In the UML 2.5.1 metamodel, LinkAction is a direct specialisation of which metaclass? — Answer: Action
+- **ID 906:** In the UML 2.5.1 metamodel, OpaqueAction is a direct specialisation of which metaclass? — Answer: Action
+- **ID 907:** In the UML 2.5.1 metamodel, OutputPin is a direct specialisation of which metaclass? — Answer: Pin
+- **ID 909:** In the UML 2.5.1 metamodel, ReadExtentAction is a direct specialisation of which metaclass? — Answer: Action
+- **ID 910:** In the UML 2.5.1 metamodel, ReadIsClassifiedObjectAction is a direct specialisation of which metaclass? — Answer: Action
+- **ID 911:** In the UML 2.5.1 metamodel, ReadLinkAction is a direct specialisation of which metaclass? — Answer: LinkAction
+- **ID 912:** In the UML 2.5.1 metamodel, ReadLinkObjectEndAction is a direct specialisation of which metaclass? — Answer: Action
+- **ID 913:** In the UML 2.5.1 metamodel, ReadLinkObjectEndQualifierAction is a direct specialisation of which metaclass? — Answer: Action
+- **ID 914:** In the UML 2.5.1 metamodel, ReadSelfAction is a direct specialisation of which metaclass? — Answer: Action
+- **ID 915:** In the UML 2.5.1 metamodel, ReadStructuralFeatureAction is a direct specialisation of which metaclass? — Answer: StructuralFeatureAction
+- **ID 916:** In the UML 2.5.1 metamodel, ReadVariableAction is a direct specialisation of which metaclass? — Answer: VariableAction
+- **ID 917:** In the UML 2.5.1 metamodel, ReclassifyObjectAction is a direct specialisation of which metaclass? — Answer: Action
+- **ID 918:** In the UML 2.5.1 metamodel, ReduceAction is a direct specialisation of which metaclass? — Answer: Action
+- **ID 921:** In the UML 2.5.1 metamodel, ReplyAction is a direct specialisation of which metaclass? — Answer: Action
+- **ID 925:** In the UML 2.5.1 metamodel, StartClassifierBehaviorAction is a direct specialisation of which metaclass? — Answer: Action
+- **ID 927:** In the UML 2.5.1 metamodel, StructuralFeatureAction is a direct specialisation of which metaclass? — Answer: Action
+- **ID 929:** In the UML 2.5.1 metamodel, TestIdentityAction is a direct specialisation of which metaclass? — Answer: Action
+- **ID 930:** In the UML 2.5.1 metamodel, UnmarshallAction is a direct specialisation of which metaclass? — Answer: Action
+- **ID 989:** Which property of ActivityParameterNode is described as: “The ____ for which the ActivityParameterNode will be accepting or providing values.”? — Answer: parameter
+- **ID 1058:** Which property of EnumerationLiteral is described as: “The ____ that this EnumerationLiteral is a member of.”? — Answer: enumeration
+- **ID 1063:** Which property of Interface is described as: “References a ProtocolStateMachine specifying the legal sequences of the invocation of the BehavioralFeatures described in the Interface.”? — Answer: protocol
+- **ID 1077:** Which property of ExecutionOccurrenceSpecification is described as: “References the ____ specification describing the ____ that is started or finished at this ExecutionOccurrenceSpecification event.”? — Answer: execution
+- **ID 1140:** Which property of InstanceSpecification is described as: “A(n) ____ of how to compute, derive, or construct the instance.”? — Answer: specification
+- **ID 1154:** Which property of Operation is described as: “The OperationTemplateParameter that exposes this element as a formal parameter.”? — Answer: templateParameter
+- **ID 1189:** Which property of Action is described as: “The ordered set of InputPins representing the ____ to the Action.”? — Answer: input
+- **ID 1193:** Which property of Action is described as: “The ordered set of OutputPins representing ____ from the Action.”? — Answer: output
+- **ID 1200:** Which property of SendSignalAction is described as: “The ____ whose instance is transmitted to the target.”? — Answer: signal
+- **ID 1406:** In the fUML execution model, ReadStructuralFeatureActionActivation is a direct specialisation of which class? — Answer: StructuralFeatureActionActivation
+- **ID 1444:** In the fUML execution model, ReadLinkActionActivation is a direct specialisation of which class? — Answer: LinkActionActivation
+- **ID 1476:** Which property of Port is described as: “An optional ProtocolStateMachine which describes valid interactions at this interaction point.”? — Answer: protocol
+- **ID 1491:** In the fUML execution model, StructuredValue is a direct specialisation of which class? — Answer: Value
+- **ID 1534:** In the fUML execution model, ClearStructuralFeatureActionActivation is a direct specialisation of which class? — Answer: StructuralFeatureActionActivation
+- **ID 1553:** Which property of LinkAction is described as: “The LinkEndData identifying the values on the ends of the links acting on by this LinkAction.”? — Answer: endData
+- **ID 1573:** In the fUML execution model, SignalEventOccurrence is a direct specialisation of which class? — Answer: EventOccurrence
+- **ID 1597:** Which UML metaclass owns this constraint? “isActual() implies that no other actualGate of the parent InteractionUse returns the same getName() as returned for self” — Answer: Gate
+- **ID 1607:** In the fUML execution model, ClassifierBehaviorInvocationEventAccepter is a direct specialisation of which class? — Answer: EventAccepter
+- **ID 1686:** Which UML metaclass owns this constraint? “isInsideCF() implies that no other inside cfragmentGate attached to a message with its other end in the same InteractionOperator as self, returns the same getName() as returned for self” — Answer: Gate
+- **ID 1713:** In the fUML execution model, ForkedToken is a direct specialisation of which class? — Answer: Token
+- **ID 1717:** Which UML metaclass owns this constraint? “A binding of a PropertyTemplateParameter representing an attribute must be to an attribute.” — Answer: Property
+- **ID 1720:** In the UML 2.5.1 metamodel, OperationTemplateParameter is a direct specialisation of which metaclass? — Answer: TemplateParameter
+- **ID 1765:** Which property of ConnectionPointReference is described as: “The entryPoint Pseudostates corresponding to this connection point.”? — Answer: entry
+- **ID 1772:** In the fUML execution model, ClearAssociationActionActivation is a direct specialisation of which class? — Answer: ActionActivation
+- **ID 1785:** Which UML metaclass owns this constraint? “If a(n) ____ has no expr, then it must have a single observation that is a DurationObservation.” — Answer: Duration
+- **ID 1808:** In the fUML execution model, UnmarshallActionActivation is a direct specialisation of which class? — Answer: ActionActivation
+- **ID 1817:** Which UML metaclass owns this constraint? “A Parameter with direction other than inout must have exactly one ActivityParameterNode in a(n) ____.” — Answer: Activity
+- **ID 1831:** In the fUML execution model, RedefinitionBasedDispatchStrategy is a direct specialisation of which class? — Answer: DispatchStrategy
+- **ID 1837:** In the fUML execution model, LiteralEvaluation is a direct specialisation of which class? — Answer: Evaluation
+
+## UAF — 64 removed (932 → 868)
+
+- **ID 44:** Which value is a literal of the enumeration ProjectKind? — Answer: Project
+- **ID 146:** In the UAF DMM, ProjectSequence is a direct specialisation of which element? — Answer: Sequence
+- **ID 233:** Which value is a literal of the enumeration InformationKind? — Answer: Information
+- **ID 372:** Which DMM element is listed in the Personnel Constraints: Competence view specification? — Answer: Competence
+- **ID 488:** Select ALL elements that appear in the Personnel Constraints: Competence view specification. (Choose 3.) — Answer: ActualOrganizationalResource; Competence; ActualResponsibility
+- **ID 586:** Which UAF viewpoint describes the services needed to directly support the operational domain, a service being a unit of work through which a provider gives a useful result to a consumer? — Answer: Services
+- **ID 653:** Which view specification sits at the intersection of the Resources viewpoint (Rs) and the Roadmap aspect? — Answer: Resources Roadmap: Forecast
+- **ID 657:** Which view specification sits at the intersection of the Architecture Management viewpoint (Am) and the Parameters aspect? — Answer: Architecture Parameters
+- **ID 661:** Which view specification sits at the intersection of the Standards viewpoint (Sd) and the Traceability aspect? — Answer: Standards Traceability
+- **ID 665:** Which view specification sits at the intersection of the Strategic viewpoint (St) and the Motivation aspect? — Answer: Strategic Motivation
+- **ID 669:** Which view specification sits at the intersection of the Strategic viewpoint (St) and the Roadmap aspect? — Answer: Strategic Roadmap: Deployment
+- **ID 673:** Which view specification sits at the intersection of the Personnel viewpoint (Ps) and the Taxonomy aspect? — Answer: Personnel Taxonomy
+- **ID 677:** Which view specification sits at the intersection of the Services viewpoint (Sv) and the Taxonomy aspect? — Answer: Services Taxonomy
+- **ID 681:** Which view specification sits at the intersection of the Strategic viewpoint (St) and the Roadmap aspect? — Answer: Strategic Roadmap: Phasing
+- **ID 685:** Which view specification sits at the intersection of the Personnel viewpoint (Ps) and the Traceability aspect? — Answer: Personnel Traceability
+- **ID 689:** Which view specification sits at the intersection of the Projects viewpoint (Pj) and the Connectivity aspect? — Answer: Project Connectivity
+- **ID 692:** Which view specification sits at the intersection of the Resources viewpoint (Rs) and the Processes aspect? — Answer: Resources Processes BPMN Semantics
+- **ID 695:** Which view specification sits at the intersection of the Services viewpoint (Sv) and the Structure aspect? — Answer: Services Structure
+- **ID 698:** Which view specification sits at the intersection of the Services viewpoint (Sv) and the Processes aspect? — Answer: Services Processes BPMN Semantics
+- **ID 701:** Which view specification sits at the intersection of the Security viewpoint (Sc) and the Connectivity aspect? — Answer: Security Connectivity
+- **ID 704:** Which view specification sits at the intersection of the Services viewpoint (Sv) and the Traceability aspect? — Answer: Services Traceability
+- **ID 707:** Which view specification sits at the intersection of the Personnel viewpoint (Ps) and the Connectivity aspect? — Answer: Personnel Connectivity
+- **ID 710:** Which view specification sits at the intersection of the Personnel viewpoint (Ps) and the States aspect? — Answer: Personnel States
+- **ID 713:** Which view specification sits at the intersection of the Personnel viewpoint (Ps) and the Structure aspect? — Answer: Personnel Structure
+- **ID 716:** Which view specification sits at the intersection of the Projects viewpoint (Pj) and the Taxonomy aspect? — Answer: Project Taxonomy
+- **ID 719:** Which view specification sits at the intersection of the Architecture Management viewpoint (Am) and the Constraints aspect? — Answer: Architecture Constraints
+- **ID 721:** Which view specification sits at the intersection of the Security viewpoint (Sc) and the Traceability aspect? — Answer: Security Traceability
+- **ID 723:** Which view specification sits at the intersection of the Personnel viewpoint (Ps) and the Constraints aspect? — Answer: Personnel Constraints: Drivers
+- **ID 725:** Which view specification sits at the intersection of the Security viewpoint (Sc) and the Constraints aspect? — Answer: Security Constraints
+- **ID 727:** Which view specification sits at the intersection of the Resources viewpoint (Rs) and the Constraints aspect? — Answer: Resources Constraints
+- **ID 729:** Which view specification sits at the intersection of the Resources viewpoint (Rs) and the States aspect? — Answer: Resources States
+- **ID 733:** Which view specification sits at the intersection of the Projects viewpoint (Pj) and the Processes aspect? — Answer: Project Processes
+- **ID 735:** Which view specification sits at the intersection of the Operational viewpoint (Op) and the Taxonomy aspect? — Answer: Operational Taxonomy
+- **ID 737:** Which view specification sits at the intersection of the Standards viewpoint (Sd) and the Taxonomy aspect? — Answer: Standards Taxonomy
+- **ID 739:** Which view specification sits at the intersection of the Personnel viewpoint (Ps) and the Constraints aspect? — Answer: Personnel Constraints: Competence
+- **ID 741:** Which view specification sits at the intersection of the Personnel viewpoint (Ps) and the Roadmap aspect? — Answer: Personnel Roadmap: Availability
+- **ID 745:** Which view specification sits at the intersection of the Security viewpoint (Sc) and the Structure aspect? — Answer: Security Structure
+- **ID 747:** Which view specification sits at the intersection of the Personnel viewpoint (Ps) and the Sequences aspect? — Answer: Personnel Sequences
+- **ID 749:** Which view specification sits at the intersection of the Personnel viewpoint (Ps) and the Processes aspect? — Answer: Personnel Processes
+- **ID 751:** Which view specification sits at the intersection of the Projects viewpoint (Pj) and the Structure aspect? — Answer: Project Structure
+- **ID 753:** Which view specification sits at the intersection of the Security viewpoint (Sc) and the Processes aspect? — Answer: Security Processes
+- **ID 757:** Which view specification sits at the intersection of the Resources viewpoint (Rs) and the Structure aspect? — Answer: Resources Structure
+- **ID 759:** Which view specification sits at the intersection of the Strategic viewpoint (St) and the Taxonomy aspect? — Answer: Strategic Taxonomy
+- **ID 761:** Which view specification sits at the intersection of the Operational viewpoint (Op) and the Processes aspect? — Answer: Operational Processes
+- **ID 763:** Which view specification sits at the intersection of the Projects viewpoint (Pj) and the Roadmap aspect? — Answer: Project Roadmap
+- **ID 765:** Which view specification sits at the intersection of the Strategic viewpoint (St) and the Processes aspect? — Answer: Strategic Processes
+- **ID 767:** Which view specification sits at the intersection of the Personnel viewpoint (Ps) and the Constraints aspect? — Answer: Personnel Constraints: Performance
+- **ID 769:** Which view specification sits at the intersection of the Operational viewpoint (Op) and the States aspect? — Answer: Operational States
+- **ID 771:** Which view specification sits at the intersection of the Standards viewpoint (Sd) and the Structure aspect? — Answer: Standards Structure
+- **ID 773:** Which view specification sits at the intersection of the Resources viewpoint (Rs) and the Traceability aspect? — Answer: Resources Traceability
+- **ID 775:** Which view specification sits at the intersection of the Operational viewpoint (Op) and the Connectivity aspect? — Answer: Operational Connectivity
+- **ID 777:** Which view specification sits at the intersection of the Actual Resources viewpoint (Ar) and the Traceability aspect? — Answer: Actual Resources Traceability
+- **ID 779:** Which view specification sits at the intersection of the Services viewpoint (Sv) and the Processes aspect? — Answer: Services Processes
+- **ID 781:** Which view specification sits at the intersection of the Standards viewpoint (Sd) and the Roadmap aspect? — Answer: Standards Roadmap
+- **ID 783:** Which view specification sits at the intersection of the Actual Resources viewpoint (Ar) and the Structure aspect? — Answer: Actual Resources Structure
+- **ID 785:** Which view specification sits at the intersection of the Operational viewpoint (Op) and the Traceability aspect? — Answer: Operational Traceability
+- **ID 787:** Which view specification sits at the intersection of the Services viewpoint (Sv) and the States aspect? — Answer: Services States
+- **ID 789:** Which view specification sits at the intersection of the Strategic viewpoint (St) and the States aspect? — Answer: Strategic States
+- **ID 793:** Which view specification sits at the intersection of the Strategic viewpoint (St) and the Constraints aspect? — Answer: Strategic Constraints
+- **ID 797:** Which view specification sits at the intersection of the Resources viewpoint (Rs) and the Connectivity aspect? — Answer: Resources Connectivity
+- **ID 799:** Which view specification sits at the intersection of the Operational viewpoint (Op) and the Constraints aspect? — Answer: Operational Constraints
+- **ID 843:** Which SysML diagram represents a UAF Sequences view? — Answer: Sequence Diagram
+- **ID 844:** Which SysML diagram represents a UAF States view? — Answer: State Machine Diagram
+- **ID 953:** In the UAF DMM, ArchitectureMetadata is a direct specialisation of which element? — Answer: Metadata
