@@ -1,5 +1,5 @@
 {
- "version": "2026-12-05",
+ "version": "2026-12-10",
  "families": [
   {
    "id": "sysml",
@@ -94,7 +94,7 @@
       "req": 7,
       "uc": 7
      },
-     "count": 490
+     "count": 460
     },
     "F": {
      "n": "Model Builder Fundamental",
@@ -115,7 +115,7 @@
       "xc": 4,
       "ext": 4
      },
-     "count": 605
+     "count": 604
     },
     "I": {
      "n": "Model Builder Intermediate",
@@ -135,7 +135,7 @@
       "pkg": 6,
       "ext": 5
      },
-     "count": 815
+     "count": 768
     },
     "A": {
      "n": "Model Builder Advanced",
@@ -201,7 +201,7 @@
       "cases": 3,
       "supp": 2
      },
-     "count": 1018
+     "count": 977
     }
    }
   },
@@ -313,7 +313,7 @@
       "pkg": 5,
       "uc": 5
      },
-     "count": 663
+     "count": 646
     },
     "I": {
      "n": "Intermediate",
@@ -331,7 +331,7 @@
       "sc": 9,
       "cls": 6
      },
-     "count": 1206
+     "count": 1144
     },
     "A": {
      "n": "Advanced",
@@ -352,7 +352,7 @@
       "stm": 5,
       "cb": 3
      },
-     "count": 1765
+     "count": 1685
     }
    }
   },
@@ -402,7 +402,7 @@
       "repr": 7,
       "trace": 4
      },
-     "count": 876
+     "count": 868
     }
    }
   }
