@@ -7,7 +7,7 @@ One study app for the OMG modelling certifications:
 - **UML 2 (OCUP 2)**: Foundation, Intermediate and Advanced
 - **UAF**: Model User
 
-About 4,950 questions with explanations and spec references. Study sessions use spaced repetition with confidence rating; mock exams use 90 questions weighted by each exam's syllabus and the real time limit.
+Over 4,700 questions with explanations and spec references. Study sessions use spaced repetition with confidence rating; mock exams use 90 questions weighted by each exam's syllabus and the real time limit.
 
 ## About and credits
 

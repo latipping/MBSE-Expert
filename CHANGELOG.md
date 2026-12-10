@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1 (2026-12-10)
+
+- Removed 203 questions whose wording gave away the answer across the SysML v1, SysML v2, UML and UAF banks. This includes UAF grid questions that spell out the view name.
+- Updated the question bank revision to 2026-12-10 and refreshed exam question counts.
+
 ## 1.0.0 (2026-12-06)
 
 - Added app and question-bank versions to Backup & settings.
