@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.4 (2026-12-10)
+
+- Changed the bottom navigation to a floating, translucent bar with a highlighted active tab.
+
 ## 1.0.3 (2026-12-10)
 
 - Removed five additional self-answering questions and [documented all 208 removals](REMOVED-QUESTIONS.md).
