@@ -412,6 +412,7 @@ function renderSettings() {
   h += '<div class="set"><p>Reset clears progress on this phone only. Save a backup first if you may want it back.</p><div class="btnrow"><button class="btn ghost" id="rsE">Reset ' + esc(E.code) + '</button><button class="btn ghost" id="rsA">Reset everything</button></div></div>';
   h += '</section><section class="frame">' + frameTab('pkg', 'Versions') +
     '<p>App version <strong>' + esc(APP_VERSION) + '</strong></p>' +
+    '<button type="button" id="refreshNow" class="btn">Refresh now</button> <span role="status" id="appUpdateStatus"></span>' +
     '<p>Question bank version <strong>' + esc(META.version) + '</strong></p></section>';
   app.innerHTML = h;
   $('#bkSave').onclick = saveBackup;
@@ -427,6 +428,77 @@ function renderSettings() {
 $('#fileIn').addEventListener('change', async e => {
   const f = e.target.files && e.target.files[0]; if (!f) return;
   try { const m = restoreFrom(await f.text()); save(); toast(m); render(); } catch (err) { toast(err.message); }
+});
+
+
+// A manual check never reloads a tab or clears the user's offline data.
+document.addEventListener("click", async event => {
+  const button = event.target.closest?.("#refreshNow");
+  if (!button || button.disabled) return;
+  const status = document.getElementById("appUpdateStatus");
+  if (!/^https?:$/.test(location.protocol)) {
+    status.textContent = "Open the hosted app to check for updates.";
+    return;
+  }
+  const controller = new AbortController();
+  const deadline = setTimeout(() => controller.abort(), 20000);
+  button.disabled = true;
+  status.textContent = "Checking for updates…";
+  try {
+    const current = APP_VERSION;
+    async function readVersion(token) {
+      const url = new URL("version.js", location.href);
+      url.searchParams.set("app-check", token);
+      const response = await fetch(url, {
+        cache: "no-store", redirect: "error", mode: "same-origin", signal: controller.signal
+      });
+      if (!response.ok) throw Error("App unavailable");
+      const text = await response.text();
+      const version = text.match(/const APP_VERSION = '(\d+\.\d+\.\d+)'/)?.[1];
+      if (!version) throw Error("Unrecognised release");
+      return version;
+    }
+    const latest = await readVersion(String(Date.now()));
+    if (latest === current) {
+      status.textContent = "Up to date · v" + current;
+      return;
+    }
+    if (latest.localeCompare(current, "en", {numeric: true}) < 0) {
+      status.textContent = "This copy is newer than the hosted version.";
+      return;
+    }
+    if (!button.isConnected) return;
+    if (navigator.serviceWorker?.controller) {
+      status.textContent = "Preparing v" + latest + "…";
+      const registration = await navigator.serviceWorker.getRegistration();
+      if (!registration.installing && !registration.waiting) await registration.update();
+      // A download can fail after update() resolves. Check the active offline copy as well.
+      while (registration.installing || registration.waiting || registration.active?.state === "activating") {
+        if (controller.signal.aborted) throw Error("Timed out");
+        if (!button.isConnected) return;
+        await new Promise(resolve => setTimeout(resolve, 100));
+      }
+      if (await readVersion("installed") !== latest) {
+        status.textContent = "The update isn’t ready yet. Try again shortly.";
+        return;
+      }
+    }
+    if (!button.isConnected || controller.signal.aborted) return;
+    status.textContent = "Version " + latest + " is available. Save any changes before opening it. ";
+    const open = document.createElement("button");
+    open.type = "button";
+    open.className = button.className;
+    open.textContent = "Open update";
+    open.onclick = async () => {
+      if (open.isConnected) location.reload();
+    };
+    status.append(open);
+  } catch {
+    status.textContent = "Couldn’t check for updates. Check your connection and try again.";
+  } finally {
+    clearTimeout(deadline);
+    button.disabled = false;
+  }
 });
 
 // ---------------- start ----------------
