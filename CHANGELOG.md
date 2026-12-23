@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.0
+- Check for a new app version under Backup & settings → Versions. Open it when ready without resetting study progress.
+
 ## 1.0.4 (2026-12-10)
 
 - Changed the bottom navigation to a floating, translucent bar with a highlighted active tab.
