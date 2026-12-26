@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.1
+- Keep bottom navigation visible when iPhone browser controls change the available screen height.
+
 ## 1.1.0
 - Check for a new app version under Backup & settings → Versions. Open it when ready without resetting study progress.
 
