@@ -509,3 +509,31 @@ loadData().then(() => { render(); }).catch(err => { console.error(err);
 });
 if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(() => {});
 })();
+
+// iOS can restore a layout viewport taller than the visible screen.
+// Measure the unshifted edge so repeated events never accumulate offsets.
+;(function keepNavigationVisible() {
+  const viewport = window.visualViewport;
+  if (!viewport) return;
+  const root = document.documentElement;
+  let settle;
+  function measure() {
+    if (document.hidden || !viewport.height) return;
+    const edge = root.clientHeight;
+    const gap = Math.ceil(edge - viewport.height - Math.max(0, viewport.offsetTop));
+    // Ignore pinch zoom and stale keyboard-sized gaps after returning to the app.
+    const lift = viewport.scale === 1 && gap > 0 && gap <= 120 ? gap : 0;
+    root.style.setProperty('--nav-lift', lift + 'px');
+  }
+  function resume() {
+    measure();
+    clearTimeout(settle);
+    settle = setTimeout(measure, 500);
+  }
+  viewport.addEventListener('resize', measure);
+  viewport.addEventListener('scroll', measure);
+  window.addEventListener('resize', resume);
+  window.addEventListener('pageshow', resume);
+  document.addEventListener('visibilitychange', resume);
+  resume();
+})();
